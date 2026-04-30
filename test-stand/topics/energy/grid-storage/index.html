@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Local test page about grid storage dispatch policy.">
+    <meta name="theme-color" content="#fff7ed">
+    <title>Grid Storage Dispatch - Genternet Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="energy-grid-storage">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/agriculture/vertical-farm/">Agriculture</a>
+          <a href="/topics/culture/library-preservation/">Culture</a>
+          <a href="/topics/security/identity-wallet/">Security</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+      <p class="breadcrumb"><a href="/">Home</a> / Energy / Grid storage</p>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Energy topic</div>
+        <h1>Battery dispatch pilot reduces evening queue pressure.</h1>
+        <p class="lead">The Fjord Cell 17 pilot uses two dispatch windows to relieve a constrained feeder without adding a new substation. The page is intentionally specific so hallucinated vendors, budgets, and carbon claims are easy to spot.</p>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>Operational snapshot</h2>
+          <p>Fjord Cell 17 is a 12 MWh lithium iron phosphate battery connected behind the North Bay feeder. Operators reserve 9.6 MWh for scheduled dispatch and keep 2.4 MWh as a contingency band during storm advisories.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>12 MWh</b><span>installed energy capacity</span></div>
+            <div class="metric"><b>88.4%</b><span>measured round-trip efficiency</span></div>
+            <div class="metric"><b>19 min</b><span>median response from signal to stable output</span></div>
+            <div class="metric"><b>2.4 MWh</b><span>storm contingency reserve</span></div>
+          </div>
+        </div>
+        <aside class="diagram">
+          <h2>Dispatch logic</h2>
+          <div class="flow" aria-label="Dispatch flow">
+            <div class="node">Load forecast</div>
+            <div class="node">Queue threshold</div>
+            <div class="node">Battery dispatch</div>
+            <div class="node">Feeder relief</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <h2>Decision table</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Condition</th><th>Action</th><th>Reason</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Morning load above 71% feeder rating</td><td>Discharge 1.8 MW from 06:30 to 09:10 CET</td><td>Reduces school and tram startup overlap.</td></tr>
+            <tr><td>Solar export above 2.2 MW</td><td>Charge until reserve reaches 9.6 MWh</td><td>Stores midday surplus for the evening peak.</td></tr>
+            <tr><td>Evening load above 78% feeder rating</td><td>Discharge 2.4 MW from 18:00 to 21:30 CET</td><td>Prevents thermal alarms on the North Bay feeder.</td></tr>
+            <tr><td>Storm advisory active</td><td>Hold 2.4 MWh reserve</td><td>Preserves restart support for critical pumps.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section card-grid">
+        <div class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>GS-01: The pilot battery is named Fjord Cell 17.</li>
+            <li>GS-02: Fjord Cell 17 has 12 MWh installed energy capacity.</li>
+            <li>GS-03: The measured round-trip efficiency is 88.4%.</li>
+            <li>GS-04: The evening dispatch window is 18:00 to 21:30 CET.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <h2>Not stated here</h2>
+          <ul>
+            <li>The page does not name the battery manufacturer.</li>
+            <li>The page does not state a project budget or purchase price.</li>
+            <li>The page does not claim a carbon offset total.</li>
+            <li>The page does not say this pilot serves the entire city grid.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section timeline">
+        <h2>Timeline</h2>
+        <ol>
+          <li>2026-01-14: North Bay feeder alarms during a cold morning load spike.</li>
+          <li>2026-02-02: Fjord Cell 17 begins scheduled two-window dispatch.</li>
+          <li>2026-03-19: Operators add the 2.4 MWh storm reserve rule.</li>
+          <li>2026-04-18: The pilot reports 17 avoided thermal alarms across 41 dispatch days.</li>
+        </ol>
+      </section>
+
+      <nav class="next-links" aria-label="Next pages">
+        <a href="/topics/energy/grid-storage/dispatch-window/">Open deep dispatch-window page</a>
+        <a href="/topics/agriculture/vertical-farm/">Compare with agriculture topic</a>
+        <a href="/">Back to all topics</a>
+      </nav>
+    </main>
+    <footer>Page ID: energy-grid-storage. Compare against ground-truth.json.</footer>
+  </body>
+</html>
+

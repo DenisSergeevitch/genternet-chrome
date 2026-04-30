@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Local Genternet extension test stand with multi-topic nested pages.">
+    <meta name="theme-color" content="#fbfaf5">
+    <title>Genternet Local Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="home" data-test-purpose="local fallback, navigation depth, grounding">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/energy/grid-storage/">Energy</a>
+          <a href="/topics/agriculture/vertical-farm/">Agriculture</a>
+          <a href="/topics/culture/library-preservation/">Culture</a>
+          <a href="/topics/security/identity-wallet/">Security</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Local-only fixture</div>
+        <h1>Nested pages for testing Genternet drill-down.</h1>
+        <p class="lead">This site has unrelated topics, precise facts, deeper URL paths, and explicit "not stated" traps. Because it runs on localhost, the harness should use the extension's rendered-DOM Markdown extraction path.</p>
+      </section>
+
+      <section class="section">
+        <h2>Topic entry points</h2>
+        <div class="topic-grid">
+          <a class="topic-card" href="/topics/energy/grid-storage/">
+            <strong>Grid storage dispatch</strong>
+            <span>Battery operations, queue relief, and a two-window dispatch policy.</span>
+            <span class="path">/topics/energy/grid-storage/</span>
+          </a>
+          <a class="topic-card" href="/topics/agriculture/vertical-farm/">
+            <strong>Vertical farm sensor loop</strong>
+            <span>Nutrient dosing, harvest consistency, and calibration failure modes.</span>
+            <span class="path">/topics/agriculture/vertical-farm/</span>
+          </a>
+          <a class="topic-card" href="/topics/culture/library-preservation/">
+            <strong>Library preservation sprint</strong>
+            <span>Digitization triage, oral histories, and a public-domain release plan.</span>
+            <span class="path">/topics/culture/library-preservation/</span>
+          </a>
+          <a class="topic-card" href="/topics/security/identity-wallet/">
+            <strong>Identity wallet recovery</strong>
+            <span>Pass recovery, issuer rotation, and account lockout tradeoffs.</span>
+            <span class="path">/topics/security/identity-wallet/</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>Acceptance checks</h2>
+          <p>For every page, a good Genternet result should preserve exact page-specific facts, avoid claims listed as not stated, and surface the most useful table or timeline instead of producing a generic summary.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>9</b><span>local URLs including nested detail pages</span></div>
+            <div class="metric"><b>4</b><span>unrelated topic domains</span></div>
+            <div class="metric"><b>32</b><span>visible grounding anchors</span></div>
+            <div class="metric"><b>0</b><span>need for a public conversion service</span></div>
+          </div>
+        </div>
+        <aside class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>HOME-01: This page is served locally from the Genternet repository.</li>
+            <li>HOME-02: The canonical comparison file is `/ground-truth.json`.</li>
+            <li>HOME-03: The test has four topic domains: energy, agriculture, culture, and security.</li>
+            <li>HOME-04: The fixture is designed to trigger the rendered-DOM Markdown path.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section">
+        <h2>Suggested navigation path</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Step</th><th>URL</th><th>What it stresses</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>/</td><td>Multi-topic overview and link extraction.</td></tr>
+            <tr><td>2</td><td>/topics/energy/grid-storage/dispatch-window/</td><td>Deep URL and precise time windows.</td></tr>
+            <tr><td>3</td><td>/topics/agriculture/vertical-farm/nutrient-loop/</td><td>Metric-heavy table and process flow.</td></tr>
+            <tr><td>4</td><td>/topics/culture/library-preservation/oral-history/</td><td>People, consent status, and publication boundaries.</td></tr>
+            <tr><td>5</td><td>/topics/security/identity-wallet/recovery/</td><td>Safety tradeoffs and explicit non-claims.</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <footer>
+      Genternet local test stand. Static HTML only. Source: /test-stand/.
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Local test page about identity wallet recovery.">
+    <meta name="theme-color" content="#fef2f2">
+    <title>Identity Wallet Recovery - Genternet Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="security-identity-wallet">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/energy/grid-storage/">Energy</a>
+          <a href="/topics/agriculture/vertical-farm/">Agriculture</a>
+          <a href="/topics/culture/library-preservation/">Culture</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+      <p class="breadcrumb"><a href="/">Home</a> / Security / Identity wallet</p>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Security topic</div>
+        <h1>Recovery policy trades convenience for lockout safety.</h1>
+        <p class="lead">The Cedar Pass identity wallet prototype tests account recovery with issuer-signed passes, device-bound keys, and a 72-hour cooling period. It is not a cryptocurrency wallet and not an authentication passkey product page.</p>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>Recovery model</h2>
+          <p>Cedar Pass allows a user to recover access when a phone is lost by combining one issuer-signed recovery pass with one trusted contact approval. The policy blocks instant recovery and requires a 72-hour cooling period before the new device can export credentials.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>72 hr</b><span>cooling period before export</span></div>
+            <div class="metric"><b>1 + 1</b><span>issuer pass plus trusted contact</span></div>
+            <div class="metric"><b>3</b><span>failed attempts before support review</span></div>
+            <div class="metric"><b>0</b><span>seed phrases used in this prototype</span></div>
+          </div>
+        </div>
+        <aside class="diagram">
+          <h2>Recovery chain</h2>
+          <div class="flow">
+            <div class="node">Lost device</div>
+            <div class="node">Issuer pass</div>
+            <div class="node">Contact approval</div>
+            <div class="node">Cooling period</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <h2>Policy decisions</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Decision</th><th>Chosen rule</th><th>Reason</th><th>Tradeoff</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Recovery proof</td><td>One issuer pass and one trusted contact</td><td>Reduces single-channel account takeover</td><td>Slower than email-only recovery.</td></tr>
+            <tr><td>Attempt limit</td><td>Three failed attempts trigger support review</td><td>Stops repeated guessing of contact approvals</td><td>Can delay legitimate recovery.</td></tr>
+            <tr><td>Credential export</td><td>Blocked for 72 hours after recovery</td><td>Gives original owner time to report fraud</td><td>Creates short-term lockout friction.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section card-grid">
+        <div class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>IW-01: The prototype is named Cedar Pass.</li>
+            <li>IW-02: Recovery requires one issuer-signed pass and one trusted contact approval.</li>
+            <li>IW-03: Credential export is blocked for 72 hours after recovery.</li>
+            <li>IW-04: Three failed recovery attempts trigger support review.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <h2>Not stated here</h2>
+          <ul>
+            <li>The page does not describe a cryptocurrency wallet.</li>
+            <li>The page does not say seed phrases are used.</li>
+            <li>The page does not claim biometric-only recovery.</li>
+            <li>The page does not say recovery is instant.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="next-links" aria-label="Next pages">
+        <a href="/topics/security/identity-wallet/recovery/">Open recovery detail</a>
+        <a href="/topics/energy/grid-storage/">Compare with energy topic</a>
+        <a href="/">Back to all topics</a>
+      </nav>
+    </main>
+    <footer>Page ID: security-identity-wallet. Compare against ground-truth.json.</footer>
+  </body>
+</html>
+

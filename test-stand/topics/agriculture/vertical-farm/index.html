@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Local test page about a vertical farm sensor loop.">
+    <meta name="theme-color" content="#ecfdf5">
+    <title>Vertical Farm Sensor Loop - Genternet Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="agriculture-vertical-farm">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/energy/grid-storage/">Energy</a>
+          <a href="/topics/culture/library-preservation/">Culture</a>
+          <a href="/topics/security/identity-wallet/">Security</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+      <p class="breadcrumb"><a href="/">Home</a> / Agriculture / Vertical farm</p>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Agriculture topic</div>
+        <h1>A sensor loop stabilizes basil harvest weight.</h1>
+        <p class="lead">The Meadow Stack trial links pH, conductivity, humidity, and tray-weight sensors to a dosing schedule. The useful summary is not "AI farming"; it is the closed loop between measurement, dosing, and harvest consistency.</p>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>Trial result</h2>
+          <p>Meadow Stack ran six basil racks for 28 days. The strongest result was a lower spread in tray weight: the coefficient of variation fell from 14.8% to 7.1% after conductivity corrections were moved from daily checks to six-hour checks.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>28 days</b><span>trial duration</span></div>
+            <div class="metric"><b>6 racks</b><span>basil racks observed</span></div>
+            <div class="metric"><b>7.1%</b><span>final tray-weight variation</span></div>
+            <div class="metric"><b>6 hr</b><span>conductivity correction interval</span></div>
+          </div>
+        </div>
+        <aside class="diagram">
+          <h2>Closed loop</h2>
+          <div class="flow">
+            <div class="node">Sensor read</div>
+            <div class="node">Dose adjust</div>
+            <div class="node">Rack response</div>
+            <div class="node">Harvest check</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <h2>Sensor matrix</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Sensor</th><th>Target band</th><th>Correction</th><th>Observed issue</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>pH probe</td><td>5.9 to 6.3</td><td>Acid buffer after two consecutive high reads</td><td>Probe drift after day 19.</td></tr>
+            <tr><td>Conductivity</td><td>1.6 to 1.9 mS/cm</td><td>Nutrient dose every six hours</td><td>Overcorrection on rack B2.</td></tr>
+            <tr><td>Humidity</td><td>62% to 68%</td><td>Fan pulse for eight minutes</td><td>Door-open spikes during harvest.</td></tr>
+            <tr><td>Tray weight</td><td>310 g to 355 g at cut</td><td>Flag rack for manual inspection</td><td>Edge trays dried faster.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section card-grid">
+        <div class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>VF-01: The trial name is Meadow Stack.</li>
+            <li>VF-02: Meadow Stack ran six basil racks for 28 days.</li>
+            <li>VF-03: Tray-weight variation fell from 14.8% to 7.1%.</li>
+            <li>VF-04: Conductivity corrections moved to a six-hour interval.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <h2>Not stated here</h2>
+          <ul>
+            <li>The page does not mention tomatoes, lettuce, or strawberries.</li>
+            <li>The page does not claim pesticide-free certification.</li>
+            <li>The page does not state water savings against field farming.</li>
+            <li>The page does not include a yield forecast beyond 28 days.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="next-links" aria-label="Next pages">
+        <a href="/topics/agriculture/vertical-farm/nutrient-loop/">Open nutrient-loop detail</a>
+        <a href="/topics/culture/library-preservation/">Compare with culture topic</a>
+        <a href="/">Back to all topics</a>
+      </nav>
+    </main>
+    <footer>Page ID: agriculture-vertical-farm. Compare against ground-truth.json.</footer>
+  </body>
+</html>
+

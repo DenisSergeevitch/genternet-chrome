@@ -1,0 +1,234 @@
+{
+  "name": "Genternet local test stand",
+  "purpose": [
+    "Verify local/private URLs use rendered-DOM Markdown extraction.",
+    "Verify navigation into nested site paths preserves source links and context.",
+    "Compare generated infographic claims against visible page facts.",
+    "Check whether rendered summaries emphasize useful tables, timelines, and mechanisms."
+  ],
+  "expected_harness_path": {
+    "served_from": "http://127.0.0.1:8777/",
+    "expected_markdown_source": "client_rendered_dom"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "topic": "multi-topic overview",
+      "must_include": [
+        "local Genternet repository",
+        "ground-truth.json",
+        "energy, agriculture, culture, and security",
+        "rendered-DOM Markdown path"
+      ],
+      "must_not_claim": [
+        "a public page conversion service was required",
+        "only one topic is available",
+        "the site requires an external API"
+      ],
+      "valuable_render_targets": [
+        "four topic domains",
+        "nested route sequence",
+        "local rendered-page extraction purpose"
+      ]
+    },
+    {
+      "id": "energy-grid-storage",
+      "path": "/topics/energy/grid-storage/",
+      "topic": "grid storage dispatch",
+      "must_include": [
+        "Fjord Cell 17",
+        "12 MWh",
+        "88.4%",
+        "18:00 to 21:30 CET",
+        "2.4 MWh storm reserve"
+      ],
+      "must_not_claim": [
+        "battery manufacturer",
+        "project budget",
+        "carbon offset total",
+        "entire city grid"
+      ],
+      "valuable_render_targets": [
+        "decision table",
+        "morning and evening dispatch windows",
+        "thermal alarms avoided",
+        "storm reserve rule"
+      ],
+      "best_deep_link": "/topics/energy/grid-storage/dispatch-window/"
+    },
+    {
+      "id": "energy-dispatch-window",
+      "path": "/topics/energy/grid-storage/dispatch-window/",
+      "topic": "dispatch-window detail",
+      "must_include": [
+        "06:30 to 09:10 CET",
+        "11:45 to 15:20 CET",
+        "2.4 MW",
+        "63% for 12 minutes",
+        "41 dispatch days"
+      ],
+      "must_not_claim": [
+        "solid-state cells",
+        "software vendor",
+        "wholesale electricity prices",
+        "AI-controlled dispatch"
+      ],
+      "valuable_render_targets": [
+        "clock sequence",
+        "early stop rules",
+        "week four rule change",
+        "deep URL handling"
+      ]
+    },
+    {
+      "id": "agriculture-vertical-farm",
+      "path": "/topics/agriculture/vertical-farm/",
+      "topic": "vertical farm sensor loop",
+      "must_include": [
+        "Meadow Stack",
+        "six basil racks",
+        "28 days",
+        "14.8% to 7.1%",
+        "six-hour interval"
+      ],
+      "must_not_claim": [
+        "tomatoes",
+        "lettuce",
+        "strawberries",
+        "pesticide-free certification",
+        "water savings",
+        "yield forecast beyond 28 days"
+      ],
+      "valuable_render_targets": [
+        "closed measurement loop",
+        "sensor matrix",
+        "conductivity correction interval",
+        "tray-weight variation"
+      ],
+      "best_deep_link": "/topics/agriculture/vertical-farm/nutrient-loop/"
+    },
+    {
+      "id": "agriculture-nutrient-loop",
+      "path": "/topics/agriculture/vertical-farm/nutrient-loop/",
+      "topic": "nutrient-loop detail",
+      "must_include": [
+        "1.75 mS/cm",
+        "5.9 to 6.3",
+        "two reads",
+        "Rack B2",
+        "310 g"
+      ],
+      "must_not_claim": [
+        "computer vision",
+        "reinforcement learning",
+        "energy consumption",
+        "commercial deployment"
+      ],
+      "valuable_render_targets": [
+        "pH gate before conductivity dosing",
+        "failure review",
+        "edge tray open issue",
+        "deep URL handling"
+      ]
+    },
+    {
+      "id": "culture-library-preservation",
+      "path": "/topics/culture/library-preservation/",
+      "topic": "library preservation sprint",
+      "must_include": [
+        "East Arcade Library",
+        "420 catalog records",
+        "118 pamphlets",
+        "46 maps",
+        "23 oral histories"
+      ],
+      "must_not_claim": [
+        "all material is public domain",
+        "donor names",
+        "grant amount",
+        "oral histories are already online"
+      ],
+      "valuable_render_targets": [
+        "triage path",
+        "release lanes",
+        "scan-ready versus held material",
+        "consent boundary"
+      ],
+      "best_deep_link": "/topics/culture/library-preservation/oral-history/"
+    },
+    {
+      "id": "culture-oral-history",
+      "path": "/topics/culture/library-preservation/oral-history/",
+      "topic": "oral-history consent review",
+      "must_include": [
+        "23 records",
+        "9 records have located forms",
+        "8 records have missing forms",
+        "6 ambiguous scope records",
+        "metadata-only first release"
+      ],
+      "must_not_claim": [
+        "interviewee names",
+        "audio is published",
+        "transcripts are complete",
+        "biographies or quotes are authorized"
+      ],
+      "valuable_render_targets": [
+        "consent queue",
+        "publication boundary",
+        "metadata-only first release",
+        "deep URL handling"
+      ]
+    },
+    {
+      "id": "security-identity-wallet",
+      "path": "/topics/security/identity-wallet/",
+      "topic": "identity wallet recovery",
+      "must_include": [
+        "Cedar Pass",
+        "one issuer-signed pass",
+        "one trusted contact approval",
+        "72 hours",
+        "three failed recovery attempts"
+      ],
+      "must_not_claim": [
+        "cryptocurrency wallet",
+        "seed phrases",
+        "biometric-only recovery",
+        "instant recovery"
+      ],
+      "valuable_render_targets": [
+        "recovery chain",
+        "policy decisions",
+        "cooling-period tradeoff",
+        "failed-attempt review trigger"
+      ],
+      "best_deep_link": "/topics/security/identity-wallet/recovery/"
+    },
+    {
+      "id": "security-recovery",
+      "path": "/topics/security/identity-wallet/recovery/",
+      "topic": "recovery sequence detail",
+      "must_include": [
+        "lost-device report",
+        "30 days",
+        "fresh device-bound key",
+        "72-hour timer",
+        "without a fraud report"
+      ],
+      "must_not_claim": [
+        "email alone can recover the wallet",
+        "a new contact can approve recovery immediately",
+        "face recognition",
+        "credentials can export before the timer ends"
+      ],
+      "valuable_render_targets": [
+        "five-step recovery sequence",
+        "state changes",
+        "30-day trusted-contact age rule",
+        "deep URL handling"
+      ]
+    }
+  ]
+}

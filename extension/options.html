@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Genternet Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="settings-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="" width="40" height="40">
+        <div>
+          <strong>Genternet</strong>
+          <span>Visual browser settings</span>
+        </div>
+      </div>
+      <p id="readyState" class="ready-state">Checking settings...</p>
+    </header>
+
+    <section class="layout" aria-label="Genternet model settings">
+      <aside class="summary">
+        <p class="eyebrow">Toolbar behavior</p>
+        <h1>Choose your LLM and image model once. The extension icon starts generation after that.</h1>
+        <dl>
+          <div>
+            <dt>LLM</dt>
+            <dd id="summaryLlm">openai-compatible</dd>
+          </div>
+          <div>
+            <dt>Provider</dt>
+            <dd id="summaryProvider">xai</dd>
+          </div>
+          <div>
+            <dt>Model</dt>
+            <dd id="summaryModel">grok-imagine-image</dd>
+          </div>
+          <div>
+            <dt>Theme</dt>
+            <dd id="summaryTheme">default</dd>
+          </div>
+          <div>
+            <dt>Debug</dt>
+            <dd id="summaryDebug">off</dd>
+          </div>
+        </dl>
+      </aside>
+
+      <form id="settingsForm" class="settings-form">
+        <fieldset>
+          <legend>LLM provider</legend>
+          <label>
+            <span>OpenAI-compatible base URL</span>
+            <small>Default is Gemini via Google's OpenAI-compatible endpoint.</small>
+            <input id="llmBaseUrl" type="url" spellcheck="false" autocomplete="off" placeholder="https://generativelanguage.googleapis.com/v1beta/openai" required>
+          </label>
+          <label>
+            <span>API key</span>
+            <input id="llmApiKey" type="password" spellcheck="false" autocomplete="off" placeholder="sk-...">
+          </label>
+          <label>
+            <span>LLM model name</span>
+            <input id="llmModel" type="text" spellcheck="false" autocomplete="off" placeholder="gemini-3.1-flash-lite-preview" required>
+          </label>
+          <label class="toggle-row">
+            <input id="llmJsonSchema" type="checkbox" checked>
+            <span>
+              <strong>JSON Schema response format</strong>
+              <small>Use structured JSON output when the provider supports it.</small>
+            </span>
+          </label>
+          <label class="toggle-row">
+            <input id="llmVision" type="checkbox" checked>
+            <span>
+              <strong>Vision input</strong>
+              <small>Send clicked-region crops to the LLM for drill-down.</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Image generation</legend>
+          <label>
+            <span>Provider</span>
+            <select id="provider">
+              <option value="xai">xAI</option>
+              <option value="replicate">Replicate</option>
+              <option value="fal">fal.ai</option>
+              <option value="openai-images">OpenAI Images</option>
+            </select>
+          </label>
+          <label>
+            <span>Image API base URL</span>
+            <input id="imageBaseUrl" type="url" spellcheck="false" autocomplete="off" placeholder="https://api.x.ai/v1" required>
+          </label>
+          <label>
+            <span>Image API key</span>
+            <input id="imageApiKey" type="password" spellcheck="false" autocomplete="off" placeholder="provider key">
+          </label>
+          <label>
+            <span>Image model name</span>
+            <input id="modelName" type="text" spellcheck="false" autocomplete="off" placeholder="grok-imagine-image" required>
+          </label>
+          <button id="useDefaultModel" type="button" class="secondary">Use image provider default</button>
+        </fieldset>
+
+        <fieldset>
+          <legend>Theme</legend>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="default" checked>
+              <span>
+                <strong>Default</strong>
+                <small>Clean editorial infographic style prompt.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="default">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="default" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="boringcore">
+              <span>
+                <strong>Boringcore</strong>
+                <small>Corporate-grade SOTA editorial infographics.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="boringcore">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="boringcore" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="gothic">
+              <span>
+                <strong>Gothic</strong>
+                <small>Dark illuminated-manuscript styling for serious summaries.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="gothic">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="gothic" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="vapoor_wave">
+              <span>
+                <strong>Vapoor Wave</strong>
+                <small>Tumblr vaporwave, marble statues, Japanese typography.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="vapoor_wave">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="vapoor_wave" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="terminal_cli">
+              <span>
+                <strong>Terminal / CLI</strong>
+                <small>Command-line dashboard styling with monospace clarity.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="terminal_cli">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="terminal_cli" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="child_illustrations">
+              <span>
+                <strong>Child Illustrations</strong>
+                <small>Balloonish, kid-friendly visuals while preserving serious content.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="child_illustrations">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="child_illustrations" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="windows_95">
+              <span>
+                <strong>Windows 95</strong>
+                <small>PlantStudio-style Win95 app GUI for the page.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="windows_95">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="windows_95" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="internet_memes">
+              <span>
+                <strong>Internet Memes</strong>
+                <small>Unhinged meme chaos with factual anchors.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="internet_memes">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="internet_memes" spellcheck="true" hidden></textarea>
+          </div>
+          <div class="theme-option">
+            <label class="choice-row">
+              <input type="radio" name="themeMode" value="custom">
+              <span>
+                <strong>Custom</strong>
+                <small>Use your own infographic style prompt.</small>
+              </span>
+            </label>
+            <button type="button" class="secondary" data-theme-edit="custom">Edit</button>
+            <textarea class="theme-editor" data-theme-prompt="custom" spellcheck="true" hidden></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Overlay</legend>
+          <label class="toggle-row">
+            <input id="debugPanel" type="checkbox">
+            <span>
+              <strong>Debug panel</strong>
+              <small>Show prompt, provider, model, and grounding details inside the overlay.</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="actions">
+          <button type="submit" class="primary">Save settings</button>
+          <button id="saveAndStart" type="button" class="secondary" disabled>Save and start pending page</button>
+          <button id="clearSettings" type="button" class="ghost">Clear saved settings</button>
+        </div>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

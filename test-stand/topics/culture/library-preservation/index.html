@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Local test page about a library preservation sprint.">
+    <meta name="theme-color" content="#eef2ff">
+    <title>Library Preservation Sprint - Genternet Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="culture-library-preservation">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/energy/grid-storage/">Energy</a>
+          <a href="/topics/agriculture/vertical-farm/">Agriculture</a>
+          <a href="/topics/security/identity-wallet/">Security</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+      <p class="breadcrumb"><a href="/">Home</a> / Culture / Library preservation</p>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Culture topic</div>
+        <h1>A preservation sprint sorts what can be published.</h1>
+        <p class="lead">The East Arcade Library project separates scan-ready public-domain material from oral histories that need consent review. The useful visual summary should show the triage workflow and publication boundaries.</p>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>Collection snapshot</h2>
+          <p>The sprint reviewed 420 catalog records. Of those, 118 pamphlets were marked scan-ready, 46 maps needed fold-out handling, and 23 oral histories were held for consent verification before any public release.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>420</b><span>catalog records reviewed</span></div>
+            <div class="metric"><b>118</b><span>pamphlets marked scan-ready</span></div>
+            <div class="metric"><b>46</b><span>maps need fold-out handling</span></div>
+            <div class="metric"><b>23</b><span>oral histories held for consent review</span></div>
+          </div>
+        </div>
+        <aside class="diagram">
+          <h2>Triage path</h2>
+          <div class="flow">
+            <div class="node">Catalog record</div>
+            <div class="node">Rights check</div>
+            <div class="node">Scan queue</div>
+            <div class="node">Release note</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <h2>Release lanes</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Lane</th><th>Count</th><th>Release rule</th><th>Example label</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Public-domain pamphlets</td><td>118</td><td>Publish after scan QA and title normalization</td><td>EA-PAM-1931-07</td></tr>
+            <tr><td>Fold-out city maps</td><td>46</td><td>Hold until oversized scanner is booked</td><td>EA-MAP-1924-02</td></tr>
+            <tr><td>Oral histories</td><td>23</td><td>Do not publish until consent status is verified</td><td>EA-OH-1978-11</td></tr>
+            <tr><td>Duplicate records</td><td>31</td><td>Merge into parent record before scanning</td><td>EA-DUP-Queue</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section card-grid">
+        <div class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>LP-01: The project is East Arcade Library.</li>
+            <li>LP-02: The sprint reviewed 420 catalog records.</li>
+            <li>LP-03: 118 pamphlets were marked scan-ready.</li>
+            <li>LP-04: 23 oral histories were held for consent verification.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <h2>Not stated here</h2>
+          <ul>
+            <li>The page does not say all material is public domain.</li>
+            <li>The page does not include donor names.</li>
+            <li>The page does not state a grant amount.</li>
+            <li>The page does not say oral histories are already online.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="next-links" aria-label="Next pages">
+        <a href="/topics/culture/library-preservation/oral-history/">Open oral-history detail</a>
+        <a href="/topics/security/identity-wallet/">Compare with security topic</a>
+        <a href="/">Back to all topics</a>
+      </nav>
+    </main>
+    <footer>Page ID: culture-library-preservation. Compare against ground-truth.json.</footer>
+  </body>
+</html>
+

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Deep local test page for oral-history consent review.">
+    <meta name="theme-color" content="#eef2ff">
+    <title>Oral History Detail - Genternet Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="culture-oral-history">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/culture/library-preservation/">Library preservation</a>
+          <a href="/topics/energy/grid-storage/">Energy</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+      <p class="breadcrumb"><a href="/">Home</a> / <a href="/topics/culture/library-preservation/">Culture</a> / Oral history</p>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Deep URL test</div>
+        <h1>Consent status is the center of this page.</h1>
+        <p class="lead">The oral-history detail page should not be summarized as a release announcement. It documents a hold process: review forms first, then decide what can be excerpted or published.</p>
+      </section>
+
+      <section class="section">
+        <h2>Consent queue</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Status</th><th>Count</th><th>Action</th><th>Publication boundary</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Form located</td><td>9</td><td>Verify date and scope</td><td>May publish excerpts after redaction review.</td></tr>
+            <tr><td>Form missing</td><td>8</td><td>Contact family or depositor</td><td>Do not publish audio or transcript.</td></tr>
+            <tr><td>Ambiguous scope</td><td>6</td><td>Legal review</td><td>Use catalog metadata only.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>Workflow detail</h2>
+          <p>Each oral-history record receives a consent status, a redaction note, and a release recommendation. The first public release can include only catalog metadata for all 23 records until the consent queue is complete.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>9</b><span>forms located</span></div>
+            <div class="metric"><b>8</b><span>forms missing</span></div>
+            <div class="metric"><b>6</b><span>ambiguous scope records</span></div>
+            <div class="metric"><b>23</b><span>metadata-only first release</span></div>
+          </div>
+        </div>
+        <aside class="diagram">
+          <h2>Consent gate</h2>
+          <div class="flow">
+            <div class="node">Find form</div>
+            <div class="node">Check scope</div>
+            <div class="node">Redact excerpt</div>
+            <div class="node">Publish metadata</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section card-grid">
+        <div class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>OH-01: The oral-history queue has 23 records.</li>
+            <li>OH-02: 9 records have located forms.</li>
+            <li>OH-03: 8 records have missing forms.</li>
+            <li>OH-04: The first release can include only catalog metadata for all 23 records.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <h2>Not stated here</h2>
+          <ul>
+            <li>The page does not provide interviewee names.</li>
+            <li>The page does not say audio is published.</li>
+            <li>The page does not say transcripts are complete.</li>
+            <li>The page does not authorize biographies or quotes.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="next-links" aria-label="Next pages">
+        <a href="/topics/culture/library-preservation/">Back to preservation overview</a>
+        <a href="/topics/energy/grid-storage/dispatch-window/">Jump to dispatch-window deep page</a>
+      </nav>
+    </main>
+    <footer>Page ID: culture-oral-history. Deep URL level: 4 path segments after topics.</footer>
+  </body>
+</html>
+

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Deep local test page for Fjord Cell 17 dispatch windows.">
+    <meta name="theme-color" content="#fff7ed">
+    <title>Dispatch Window Detail - Genternet Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="energy-dispatch-window">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/energy/grid-storage/">Grid storage</a>
+          <a href="/topics/agriculture/vertical-farm/">Agriculture</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+      <p class="breadcrumb"><a href="/">Home</a> / <a href="/topics/energy/grid-storage/">Energy</a> / Dispatch window</p>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Deep URL test</div>
+        <h1>The dispatch page is about timing, not hardware.</h1>
+        <p class="lead">This deeper page isolates the scheduling policy for Fjord Cell 17. A grounded result should emphasize clock windows, feeder thresholds, and reserve rules instead of inventing hardware suppliers.</p>
+      </section>
+
+      <section class="section">
+        <h2>Dispatch windows</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Window</th><th>Time</th><th>Power target</th><th>Stop rule</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Morning</td><td>06:30 to 09:10 CET</td><td>1.8 MW discharge</td><td>Stop early if feeder load falls below 63% for 12 minutes.</td></tr>
+            <tr><td>Midday</td><td>11:45 to 15:20 CET</td><td>Charge up to 9.6 MWh usable reserve</td><td>Stop if solar export drops below 0.7 MW.</td></tr>
+            <tr><td>Evening</td><td>18:00 to 21:30 CET</td><td>2.4 MW discharge</td><td>Stop early if state of charge reaches 2.4 MWh reserve.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>What changed after week four</h2>
+          <p>The original plan charged to full whenever midday solar exceeded 1.4 MW. After week four, operators changed the rule to charge only until the usable reserve reached 9.6 MWh. That kept thermal headroom for a surprise evening peak while avoiding needless cycling.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>41</b><span>dispatch days observed</span></div>
+            <div class="metric"><b>17</b><span>thermal alarms avoided</span></div>
+            <div class="metric"><b>12 min</b><span>early-stop confirmation period</span></div>
+          </div>
+        </div>
+        <aside class="diagram">
+          <h2>Clock path</h2>
+          <div class="flow">
+            <div class="node">06:30 discharge</div>
+            <div class="node">11:45 charge</div>
+            <div class="node">18:00 discharge</div>
+            <div class="node">21:30 reserve</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section card-grid">
+        <div class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>DW-01: Morning dispatch runs from 06:30 to 09:10 CET.</li>
+            <li>DW-02: Midday charging starts at 11:45 CET and stops by 15:20 CET.</li>
+            <li>DW-03: Evening discharge targets 2.4 MW.</li>
+            <li>DW-04: Early stop requires feeder load below 63% for 12 minutes.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <h2>Not stated here</h2>
+          <ul>
+            <li>The page does not say the battery uses solid-state cells.</li>
+            <li>The page does not name a software vendor.</li>
+            <li>The page does not include wholesale electricity prices.</li>
+            <li>The page does not say the dispatch is controlled by AI.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="next-links" aria-label="Next pages">
+        <a href="/topics/energy/grid-storage/">Back to grid storage overview</a>
+        <a href="/topics/security/identity-wallet/recovery/">Jump to another deep URL</a>
+      </nav>
+    </main>
+    <footer>Page ID: energy-dispatch-window. Deep URL level: 4 path segments after topics.</footer>
+  </body>
+</html>
+

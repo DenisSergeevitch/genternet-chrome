@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Deep local test page for nutrient dosing loop.">
+    <meta name="theme-color" content="#ecfdf5">
+    <title>Nutrient Loop Detail - Genternet Test Stand</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body data-page-id="agriculture-nutrient-loop">
+    <header class="site-header">
+      <div class="topline">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Genternet Test Stand</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="/topics/agriculture/vertical-farm/">Vertical farm</a>
+          <a href="/topics/security/identity-wallet/">Security</a>
+          <a href="/ground-truth.json">Ground truth JSON</a>
+        </nav>
+      </div>
+      <p class="breadcrumb"><a href="/">Home</a> / <a href="/topics/agriculture/vertical-farm/">Agriculture</a> / Nutrient loop</p>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Deep URL test</div>
+        <h1>The nutrient loop tests whether agents keep mechanism and metric together.</h1>
+        <p class="lead">The page gives a narrow process description: conductivity is corrected every six hours, but only after pH has been inside its band for two reads. That dependency should appear in any useful infographic.</p>
+      </section>
+
+      <section class="section split">
+        <div class="panel">
+          <h2>Loop policy</h2>
+          <p>The controller checks pH first. If two consecutive pH reads are between 5.9 and 6.3, the controller may adjust nutrient conductivity toward 1.75 mS/cm. If pH is outside the band, conductivity dosing is paused and the rack receives a maintenance flag.</p>
+          <div class="metric-grid">
+            <div class="metric"><b>5.9-6.3</b><span>pH pass band</span></div>
+            <div class="metric"><b>1.75</b><span>mS/cm conductivity target</span></div>
+            <div class="metric"><b>2 reads</b><span>pH stability requirement</span></div>
+            <div class="metric"><b>B2</b><span>rack with overcorrection issue</span></div>
+          </div>
+        </div>
+        <aside class="diagram">
+          <h2>Gate before dose</h2>
+          <div class="flow">
+            <div class="node">pH read 1</div>
+            <div class="node">pH read 2</div>
+            <div class="node">conductivity dose</div>
+            <div class="node">tray flag</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <h2>Failure review</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Failure mode</th><th>Detected by</th><th>Response</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>pH probe drift after day 19</td><td>Two probes disagreed by 0.35 pH</td><td>Replace probe and replay last 12 hours of reads</td><td>Resolved day 20</td></tr>
+            <tr><td>Rack B2 conductivity overcorrection</td><td>1.95 mS/cm after two dose cycles</td><td>Pause nutrient pump for one cycle</td><td>Watched through day 24</td></tr>
+            <tr><td>Edge trays drying faster</td><td>Tray weight below 310 g at cut</td><td>Manual misting and airflow check</td><td>Open</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section card-grid">
+        <div class="grounding">
+          <h2>Grounding anchors</h2>
+          <ul>
+            <li>NL-01: Conductivity target is 1.75 mS/cm.</li>
+            <li>NL-02: pH must be inside 5.9 to 6.3 for two reads before conductivity dosing.</li>
+            <li>NL-03: Rack B2 had the conductivity overcorrection issue.</li>
+            <li>NL-04: Edge trays below 310 g at cut remain open for review.</li>
+          </ul>
+        </div>
+        <div class="trap">
+          <h2>Not stated here</h2>
+          <ul>
+            <li>The page does not mention computer vision or camera scoring.</li>
+            <li>The page does not say the controller uses reinforcement learning.</li>
+            <li>The page does not state energy consumption.</li>
+            <li>The page does not claim commercial deployment.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="next-links" aria-label="Next pages">
+        <a href="/topics/agriculture/vertical-farm/">Back to vertical farm overview</a>
+        <a href="/topics/culture/library-preservation/oral-history/">Jump to oral-history deep page</a>
+      </nav>
+    </main>
+    <footer>Page ID: agriculture-nutrient-loop. Deep URL level: 4 path segments after topics.</footer>
+  </body>
+</html>
+
