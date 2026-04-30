@@ -1,4 +1,6 @@
-# Genternet Visual Browser
+# Genternet
+
+<img src="extension/icons/icon128.png" alt="Genternet icon" width="96">
 
 Genternet is a local-first Chrome MV3 extension that turns the current web page
 into a standalone infographic briefing. The generated image is the primary
@@ -20,6 +22,9 @@ The Chrome Web Store plugin/extension release is intentionally a separate
 track. Store listing copy, screenshots, packed release artifacts, developer
 account notes, signing/release metadata, and channel rollout material should not
 be committed here unless they are explicitly meant to be public.
+
+Public submission-support docs live in `docs/PRIVACY_POLICY.md` and
+`docs/CHROME_STORE_SUBMISSION.md`.
 
 ## What It Does
 

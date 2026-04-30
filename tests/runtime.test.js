@@ -443,6 +443,7 @@ test("extension runtime visualize and focus pipeline works with mocked providers
 
 test("extension package excludes Python and eval artifacts", () => {
   const files = walkFiles(EXTENSION_ROOT).map((file) => path.relative(EXTENSION_ROOT, file));
+  assert.deepEqual(files.filter((file) => path.basename(file) === ".DS_Store"), []);
   assert.deepEqual(files.filter((file) => file.endsWith(".py")), []);
   assert.deepEqual(files.filter((file) => /(^|\/)(txt2img|runs|data)(\/|$)/.test(file)), []);
   assert.deepEqual(files.filter((file) => /rank\.html$/.test(file)), []);
@@ -464,6 +465,7 @@ test("content script lets Escape cancel active image-region drag selection", () 
 
 test("env policy keeps real keys ignored and examples visible", () => {
   const ignore = fs.readFileSync(path.join(ROOT, ".gitignore"), "utf8");
+  assert.match(ignore, /^\.DS_Store$/m);
   assert.match(ignore, /^\.env$/m);
   assert.match(ignore, /^\.env\.\*$/m);
   assert.match(ignore, /^!\.env\.example$/m);

@@ -13,6 +13,15 @@ Chrome Web Store publishing is a separate operational track.
 - Private QA results tied to provider keys, billing, or user accounts.
 - Any key, token, or secret used for live provider testing.
 
+## Public Store-Support Docs
+
+The privacy policy and reviewer-facing submission notes may live in this public
+repo because they describe the source runtime and contain no private keys or
+account details:
+
+- `PRIVACY_POLICY.md`
+- `CHROME_STORE_SUBMISSION.md`
+
 ## Source Of Truth Shared With Store Builds
 
 The Store build should be produced from `extension/` after review. Before
@@ -22,7 +31,8 @@ packaging:
 2. Review `extension/manifest.json` permissions and host permissions.
 3. Confirm no `.env`, test fixtures, docs, local caches, or generated artifacts
    are included in the packaged extension.
-4. Load the same `extension/` folder unpacked in Chrome and run the visual flow
+4. Confirm no `.DS_Store` or other OS metadata files are included.
+5. Load the same `extension/` folder unpacked in Chrome and run the visual flow
    against `test-stand/`.
 
 The Store track may keep its own release checklist and submission artifacts

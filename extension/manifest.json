@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Genternet Visual Browser",
+  "name": "Genternet",
   "version": "0.1.0",
   "description": "Local MVP overlay for turning the current page into an infographic visual browser.",
   "permissions": [

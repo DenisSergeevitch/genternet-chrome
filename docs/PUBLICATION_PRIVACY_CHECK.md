@@ -9,6 +9,8 @@ private parent workspace.
 
 No private workspace data, credentials, generated model-evaluation artifacts, or
 Chrome Web Store release artifacts were found in the staged public repo.
+Public privacy-policy and Chrome Web Store submission-note drafts are present in
+`docs/`; they contain no real provider keys.
 
 ## What Was Checked
 
@@ -28,6 +30,7 @@ Chrome Web Store release artifacts were found in the staged public repo.
 - `npm run check` passed, including the package-boundary test that rejects
   Python, eval artifacts, ranking pages, generated data, and `txt2img` inside
   the extension bundle.
+- `.DS_Store` files are ignored and should be removed before packaging.
 
 ## Runtime Privacy Boundary
 
@@ -45,3 +48,5 @@ local-first, BYOK, provider-configurable.
 - Re-run this check after any copy from the private parent workspace.
 - Keep Chrome Web Store listing assets, packed builds, store-console notes, and
   rollout metadata outside this public repo unless deliberately made public.
+- Host the privacy policy at a URL and use that URL in the Chrome Web Store
+  privacy policy field before submission.
