@@ -107,18 +107,6 @@ needs a generated overview image, generated focus image after region selection,
 and exact back/forward restoration of prior images without another provider
 call.
 
-## Public Repo Boundary
-
-This public folder should not include:
-
-- private `.env` files or real provider keys
-- `.venv/`, `node_modules/`, caches, or local browser profiles
-- `txt2img/` model-ranking labs, generated images, `runs/`, candidate JSON, or
-  ranking HTML
-- Chrome Web Store listing assets and release-channel notes unless they are
-  deliberately public
-- packed `.crx`, `.zip`, or signed release artifacts
-
 ## License
 
 MIT.
